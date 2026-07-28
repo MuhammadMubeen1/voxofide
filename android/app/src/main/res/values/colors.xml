@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color - Blue -->
+    <color name="primary">#FF2196F3</color>
+    
+    <!-- Darker variant of primary - Dark Blue -->
+    <color name="primary_dark">#FF1976D2</color>
+    
+    <!-- Accent color - Orange -->
+    <color name="accent">#FFFF9800</color>
+    
+    <!-- Basic colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    
+    <!-- Optional additional colors -->
+    <color name="red">#FFF44336</color>
+    <color name="green">#FF4CAF50</color>
+    <color name="yellow">#FFFFEB3B</color>
+    <color name="gray">#FF9E9E9E</color>
+    <color name="gray_light">#FFEEEEEE</color>
+    <color name="gray_dark">#FF212121</color>
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "327594664716",
+    "project_id": "voxofied-be8ca",
+    "storage_bucket": "voxofied-be8ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327594664716:android:4e42f36dfe1fdef27b1f29",
+        "android_client_info": {
+          "package_name": "com.example.voxofide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVRSh7IdAXXCNPIbuniX4KDrAOKJYRITw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327594664716:android:6300ea9d3252a3877b1f29",
+        "android_client_info": {
+          "package_name": "voxofied.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVRSh7IdAXXCNPIbuniX4KDrAOKJYRITw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
